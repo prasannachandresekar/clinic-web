@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Herbal Clinic</title>
+  <meta name="description" content="Admin dashboard for Herbal Clinic.">
+  <link rel="icon" href="assets/images/favicon.jpg">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container-fluid">
+  <div class="row min-vh-100">
+
+    <!-- Sidebar -->
+    <aside class="col-lg-2 col-md-3 p-0 border-end" style="background:var(--card);">
+      <div class="p-3 border-bottom">
+        <a href="index.html" class="text-decoration-none d-flex align-items-center gap-2 fw-bold">
+          <span class="brand-badge">HC</span>
+          <span>Herbal Clinic</span>
+        </a>
+        <div class="text-muted small mt-2">Admin Panel</div>
+      </div>
+
+      <div class="p-3">
+        <button id="themeToggle" class="btn btn-soft btn-sm w-100 mb-3" onclick="toggleTheme()">
+          <i class="bi bi-moon-stars"></i> Theme
+        </button>
+
+        <div class="list-group">
+          <a href="#" class="list-group-item list-group-item-action active" data-section-link="section-analytics">
+            <i class="bi bi-graph-up me-2"></i>Analytics
+          </a>
+          <a href="#" class="list-group-item list-group-item-action" data-section-link="section-users">
+            <i class="bi bi-people me-2"></i>Users
+          </a>
+          <a href="#" class="list-group-item list-group-item-action" data-section-link="section-orders">
+            <i class="bi bi-bag-check me-2"></i>Orders
+          </a>
+          <a href="#" class="list-group-item list-group-item-action" data-section-link="section-messages">
+            <i class="bi bi-chat-left-text me-2"></i>Messages
+          </a>
+        </div>
+
+        <hr>
+        <a href="index.html" class="btn btn-brand text-white w-100">
+          <i class="bi bi-box-arrow-left me-2"></i>Back to Website
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="col-lg-10 col-md-9 p-0">
+      <div class="p-4 border-bottom" style="background:var(--card);">
+        <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+          <div>
+            <h1 class="h4 fw-bold mb-1">Dashboard</h1>
+            <div class="text-muted small">Manage clinic content, users, and messages.</div>
+          </div>
+          <div class="d-flex gap-2">
+            <button class="btn btn-soft"><i class="bi bi-bell"></i></button>
+            <button class="btn btn-soft"><i class="bi bi-person-circle"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-4">
+
+        <!-- Analytics -->
+        <section id="section-analytics" data-section>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card soft-shadow rounded-5">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between">
+                    <div>
+                      <div class="text-muted small">Total Users</div>
+                      <div class="h3 fw-bold mb-0">1,240</div>
+                    </div>
+                    <div class="icon-pill"><i class="bi bi-people"></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card soft-shadow rounded-5">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between">
+                    <div>
+                      <div class="text-muted small">Appointments</div>
+                      <div class="h3 fw-bold mb-0">86</div>
+                    </div>
+                    <div class="icon-pill"><i class="bi bi-calendar2-check"></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card soft-shadow rounded-5">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between">
+                    <div>
+                      <div class="text-muted small">Messages</div>
+                      <div class="h3 fw-bold mb-0">14</div>
+                    </div>
+                    <div class="icon-pill"><i class="bi bi-chat-dots"></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card rounded-5 mt-4">
+            <div class="card-body p-4">
+              <h5 class="fw-bold mb-2">Quick Notes</h5>
+              <p class="text-muted mb-0">
+                This is a static beginner-friendly dashboard. Later you can connect it to backend.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Users -->
+        <section id="section-users" class="d-none" data-section>
+          <div class="card soft-shadow rounded-5">
+            <div class="card-body p-4">
+              <h5 class="fw-bold mb-3">Users</h5>
+              <div class="table-responsive">
+                <table class="table table-striped align-middle">
+                  <thead>
+                    <tr>
+                      <th>Name</th>
+                      <th>Email</th>
+                      <th>Status</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Prasanna</td>
+                      <td>prasanna@email.com</td>
+                      <td><span class="badge bg-success">Active</span></td>
+                      <td><button class="btn btn-soft btn-sm">View</button></td>
+                    </tr>
+                    <tr>
+                      <td>Billa</td>
+                      <td>billa@email.com</td>
+                      <td><span class="badge bg-warning text-dark">Pending</span></td>
+                      <td><button class="btn btn-soft btn-sm">View</button></td>
+                    </tr>
+                    <tr>
+                      <td>Anu</td>
+                      <td>anu@email.com</td>
+                      <td><span class="badge bg-danger">Blocked</span></td>
+                      <td><button class="btn btn-soft btn-sm">View</button></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Orders -->
+        <section id="section-orders" class="d-none" data-section>
+          <div class="card soft-shadow rounded-5">
+            <div class="card-body p-4">
+              <h5 class="fw-bold mb-3">Orders</h5>
+              <div class="table-responsive">
+                <table class="table table-striped align-middle">
+                  <thead>
+                    <tr>
+                      <th>Order ID</th>
+                      <th>Service</th>
+                      <th>Amount</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>#1001</td>
+                      <td>Panchakarma</td>
+                      <td>₹6999</td>
+                      <td><span class="badge bg-success">Paid</span></td>
+                    </tr>
+                    <tr>
+                      <td>#1002</td>
+                      <td>Consultation</td>
+                      <td>₹999</td>
+                      <td><span class="badge bg-warning text-dark">Pending</span></td>
+                    </tr>
+                    <tr>
+                      <td>#1003</td>
+                      <td>Stress Care</td>
+                      <td>₹4999</td>
+                      <td><span class="badge bg-danger">Cancelled</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Messages -->
+        <section id="section-messages" class="d-none" data-section>
+          <div class="card soft-shadow rounded-5">
+            <div class="card-body p-4">
+              <h5 class="fw-bold mb-3">Messages</h5>
+
+              <div class="border rounded-5 p-3 mb-3">
+                <div class="fw-bold">Appointment Request</div>
+                <div class="text-muted small">"Hi, I want to book a consultation."</div>
+              </div>
+
+              <div class="border rounded-5 p-3 mb-3">
+                <div class="fw-bold">Pricing Question</div>
+                <div class="text-muted small">"Do you have weekend packages?"</div>
+              </div>
+
+              <div class="border rounded-5 p-3">
+                <div class="fw-bold">Feedback</div>
+                <div class="text-muted small">"Great experience. Thank you!"</div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/dashboard.js"></script>
+</body>
+</html>

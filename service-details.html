@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Details | Herbal Clinic</title>
+  <meta name="description"
+    content="Herbal Clinic — Ayurveda-inspired wellness services, consultations, and treatments.">
+  <link rel="icon" href="assets/images/favicon.jpg">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Main CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <span class="brand-badge">HC</span>
+        <span>Herbal Clinic</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <!-- Theme Toggle (always top-right) -->
+        <button id="themeToggle" class="btn btn-soft btn-sm" onclick="toggleTheme()">
+          <i class="bi bi-moon-stars"></i>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="collapse navbar-collapse order-lg-2">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link " href="home-2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link " href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link " href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link " href="pricing.html">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="ms-lg-3 d-flex gap-2 mt-3 mt-lg-0">
+          <a href="login.html" class="btn btn-outline-success btn-sm">Login</a>
+          <a href="register.html" class="btn btn-brand btn-sm text-white">Sign Up</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="mb-0 d-flex align-items-center gap-2">
+        <span class="brand-badge">HC</span> Herbal Clinic
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="list-group">
+        <a class="list-group-item list-group-item-action" href="index.html">Home</a>
+        <a class="list-group-item list-group-item-action" href="home-2.html">Home 2</a>
+        <a class="list-group-item list-group-item-action" href="about.html">About</a>
+        <a class="list-group-item list-group-item-action" href="services.html">Services</a>
+        <a class="list-group-item list-group-item-action" href="blog.html">Blog</a>
+        <a class="list-group-item list-group-item-action" href="pricing.html">Pricing</a>
+        <a class="list-group-item list-group-item-action" href="contact.html">Contact</a>
+        <hr>
+        <a class="list-group-item list-group-item-action" href="login.html"><i
+            class="bi bi-box-arrow-in-right me-2"></i>Login</a>
+        <a class="list-group-item list-group-item-action" href="register.html"><i
+            class="bi bi-person-plus me-2"></i>Sign Up</a>
+      </div>
+    </div>
+  </div>
+
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-2">
+          <div>
+            <h1 class="fw-bold mb-1">Service Details</h1>
+            <p class="text-muted mb-0">Example: Panchakarma Therapy (FAQ + Pricing included).</p>
+          </div>
+          <a href="services.html" class="btn btn-soft">← Back to Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="card soft-shadow rounded-5">
+              <div class="card-body p-4 p-lg-5">
+                <h2 class="section-title mb-2">Panchakarma Therapy</h2>
+                <p class="text-muted">
+                  A traditional therapy program designed to support cleansing, balance, and recovery.
+                  This page is structured so you can reuse it for any service.
+                </p>
+
+                <h5 class="fw-bold mt-4">What’s Included</h5>
+                <ul class="text-muted">
+                  <li>Doctor consultation + assessment</li>
+                  <li>Therapy sessions (based on plan)</li>
+                  <li>Diet guidance</li>
+                  <li>Follow-up recommendations</li>
+                </ul>
+
+                <h5 class="fw-bold mt-4">Who is it for?</h5>
+                <p class="text-muted mb-0">
+                  Suitable for people who want a guided wellness reset, improved digestion, and reduced stress.
+                </p>
+              </div>
+            </div>
+
+            <div class="card soft-shadow rounded-5 mt-4">
+              <div class="card-body p-4 p-lg-5">
+                <h3 class="section-title mb-3">FAQ</h3>
+
+                <div class="accordion" id="faqAcc">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                        How many sessions are needed?
+                      </button>
+                    </h2>
+                    <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+                      <div class="accordion-body text-muted">
+                        It depends on your consultation. Many people start with a 7-day or 14-day plan.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q2">
+                        Is this safe?
+                      </button>
+                    </h2>
+                    <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+                      <div class="accordion-body text-muted">
+                        Yes, when guided by trained professionals. We keep hygiene and comfort as priority.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q3">
+                        Can I continue my daily work?
+                      </button>
+                    </h2>
+                    <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+                      <div class="accordion-body text-muted">
+                        Most plans are designed to be manageable. Your doctor will guide you based on routine.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Pricing Sidebar -->
+          <div class="col-lg-4">
+            <div class="card soft-shadow rounded-5">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3">Pricing</h5>
+
+                <div class="border rounded-5 p-3 mb-3">
+                  <div class="d-flex justify-content-between">
+                    <div class="fw-bold">Starter</div>
+                    <div class="fw-bold">₹1999</div>
+                  </div>
+                  <div class="text-muted small">Consultation + 1 session</div>
+                </div>
+
+                <div class="border rounded-5 p-3 mb-3">
+                  <div class="d-flex justify-content-between">
+                    <div class="fw-bold">Standard</div>
+                    <div class="fw-bold">₹6999</div>
+                  </div>
+                  <div class="text-muted small">7 sessions + guidance</div>
+                </div>
+
+                <div class="border rounded-5 p-3 mb-3">
+                  <div class="d-flex justify-content-between">
+                    <div class="fw-bold">Premium</div>
+                    <div class="fw-bold">₹12999</div>
+                  </div>
+                  <div class="text-muted small">14 sessions + follow-up</div>
+                </div>
+
+                <a href="contact.html" class="btn btn-brand text-white w-100">Book This Service</a>
+                <p class="text-muted small mt-3 mb-0">
+                  Note: pricing is sample. You can edit easily in HTML.
+                </p>
+              </div>
+            </div>
+
+            <div class="card rounded-5 mt-4">
+              <div class="card-body p-4">
+                <h6 class="fw-bold">Need help choosing?</h6>
+                <p class="text-muted small mb-3">Talk to us and we’ll recommend the right plan.</p>
+                <a href="contact.html" class="btn btn-soft w-100">Contact Support</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 fw-bold fs-5 mb-2">
+            <span class="brand-badge">HC</span>
+            <span>Herbal Clinic</span>
+          </div>
+          <p class="text-muted mb-3">
+            A calm space for Ayurveda-inspired wellness. Consultations, herbal therapies, and lifestyle guidance.
+          </p>
+          <div class="d-flex gap-2">
+            <a class="btn btn-soft btn-sm" href="#"><i class="bi bi-instagram"></i></a>
+            <a class="btn btn-soft btn-sm" href="#"><i class="bi bi-facebook"></i></a>
+            <a class="btn btn-soft btn-sm" href="#"><i class="bi bi-youtube"></i></a>
+            <a class="btn btn-soft btn-sm" href="#"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold">Company</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="about.html">About</a></li>
+            <li class="mb-2"><a href="services.html">Services</a></li>
+            <li class="mb-2"><a href="blog.html">Blog</a></li>
+            <li class="mb-2"><a href="pricing.html">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold">Support</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="contact.html">Contact</a></li>
+            <li class="mb-2"><a href="coming-soon.html">Maintenance</a></li>
+
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h6 class="fw-bold">Newsletter</h6>
+          <p class="text-muted small mb-3">Get simple health tips and clinic updates. No spam.</p>
+          <form class="d-flex gap-2">
+            <input class="form-control" type="email" placeholder="Email address">
+            <button class="btn btn-brand text-white" type="button">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <hr class="my-4">
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div class="small text-muted">© 2026 Herbal Clinic. All rights reserved.</div>
+        <div class="small text-muted">Built with Bootstrap 5 • RTL Ready</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="btn btn-brand text-white back-to-top" type="button">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Main JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
